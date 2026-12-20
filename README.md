@@ -67,7 +67,12 @@ the way tell you about the thief, so you can build the case for your warrant.
 When you start the chase it switches to a map of the 50 states, one square for each, placed
 roughly where it is on a real map. Your square is colored and has a dot, the states you can
 travel to are outlined and numbered, a line shows your trail, and every state you've already
-been to gets a red pin, so you can see at a glance where not to go again.
+been to gets a red pin, so you can see at a glance where not to go again. Each time you land,
+you first see your detective step off the plane or train, or out of the time portal, under a
+sign with the capital's name. If a henchman jumps out from behind a crate, your detective
+turns their way with a smirk. When you make an
+arrest, you see your detective lead the thief, in handcuffs, into a jail cell; the cell door
+slides shut and a sign says Case Closed, with the thief's name.
 
 The moment you reach the thief's last state, sirens wail as a police car races in from
 the side and pulls up in front of you. The judge issues the warrant on the spot, and the
@@ -112,7 +117,8 @@ Guide on the main menu opens it in your web browser, and it prints well too. Eac
 heading, so a screen reader can jump between states with H.
 
 To open the Field Guide during an exam on Windows, press F anywhere in the game, or Alt+F in
-the answer box (its Open the Field Guide button). On Android, the answer box has a Field
+the answer box (its Open the Field Guide button). When you've found the answer, switch back
+to the game (Alt+Tab) and the answer box opens again by itself. On Android, the answer box has a Field
 Guide button; with a keyboard, F works too.
 
 When you have solved enough cases for a new rank, your chief gives you a promotion exam:

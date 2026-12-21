@@ -69,12 +69,18 @@ real shape and its name in bold in the middle. Alaska and Hawaii sit in the bott
 corner, and the names of the small eastern states are just off the coast, with a line to each
 state. Your state is colored and has a dot by its name, the states you can travel to are
 outlined and numbered, a line shows your trail, and every state you've already been to gets
-a red edge and a red pin, so you can see at a glance where not to go again. Each time you land,
+a red edge and a red pin, so you can see at a glance where not to go again. The thief's trail, as far as
+you've found it, is a wide red line. If you get lost, it ends at a red ring on the state
+where the trail went cold, so you know where to go back to. Each time you land,
 you first see your detective step off the plane or train, or out of the time portal, under a
 sign with the capital's name. If a henchman jumps out from behind a crate, your detective
 turns their way with a smirk. When you make an
 arrest, you see your detective lead the thief, in handcuffs, into a jail cell; the cell door
-slides shut and a sign says Case Closed, with the thief's name.
+slides shut and a sign says Case Closed, with the thief's name. When you're promoted, your chief hands
+you a new tag for your rank, and a close-up shows it with the rank's name. Each tag has the
+theme's emblem (a paw print, a steam engine, a magnifying glass or an hourglass) and one star
+for each rank. It's bronze at first, then silver, then gold. The two highest ranks add a red
+ribbon, and the top rank adds a laurel wreath.
 
 The moment you reach the thief's last state, sirens wail as a police car races in from
 the side and pulls up in front of you. The judge issues the warrant on the spot, and the
@@ -86,6 +92,11 @@ dirty trick: a flowerpot dropped from a ledge, a railcar uncoupled, a sedan spla
 with rainwater. It costs you an hour, but it tells you you're on the thief's trail. No
 henchman when you land means you've gone the wrong way. Henchmen never give away who the
 thief is.
+
+Every gang has four henchmen, each with their own look and voice: in the dog theme, for example,
+a scruffy alley cat, a kitten in a striped sweater, a black cat in a trench coat and a big
+orange cat who'd rather nap. They have a dozen different tricks between them, and a case
+never uses the same trick twice.
 
 Every state has its own soundscape, made from real field recordings: ocean surf on the
 coasts, a forest stream in the mountains, crickets on warm southern nights, and now and then
@@ -110,6 +121,13 @@ three hours), and the narrator tells you the right answer when you miss. If Sund
 comes first, the boss gets away with an evil laugh, and your chief tells you that you still
 did a great job and you'll get them next time. At the end the boss lets out a defeated groan, a sad
 trombone plays, the cell door clangs shut, and your chief has a lot to say.
+
+## Ranks
+
+Every promotion makes your cases longer, with more clues to solve on the way to the thief:
+3 clues at the first rank, then 5, 7, 8, and 9 at the top rank. Up to the fourth rank there's
+time to ask every witness in every state before Sunday at 5 PM. At the top rank there isn't,
+so you'll have to choose who to ask. The final case has 9 clues too, and then the chase.
 
 ## Promotion exams and the Field Guide
 

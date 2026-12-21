@@ -64,10 +64,12 @@ The chief then briefs you herself, like the opening of a detective story: what w
 where it was taken from, which gang did it, and the prime suspect's name and file (it goes
 into your notes). Then she sends you out of her office to catch that crook. Witnesses along
 the way tell you about the thief, so you can build the case for your warrant.
-When you start the chase it switches to a map of the 50 states, one square for each, placed
-roughly where it is on a real map. Your square is colored and has a dot, the states you can
-travel to are outlined and numbered, a line shows your trail, and every state you've already
-been to gets a red pin, so you can see at a glance where not to go again. Each time you land,
+When you start the chase it switches to a map of the United States, with every state in its
+real shape and its name in bold in the middle. Alaska and Hawaii sit in the bottom left
+corner, and the names of the small eastern states are just off the coast, with a line to each
+state. Your state is colored and has a dot by its name, the states you can travel to are
+outlined and numbered, a line shows your trail, and every state you've already been to gets
+a red edge and a red pin, so you can see at a glance where not to go again. Each time you land,
 you first see your detective step off the plane or train, or out of the time portal, under a
 sign with the capital's name. If a henchman jumps out from behind a crate, your detective
 turns their way with a smirk. When you make an

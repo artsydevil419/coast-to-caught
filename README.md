@@ -45,6 +45,13 @@ which side each travel click comes from.
 Each theme has its own suspects, witnesses, treasures, ranks, colors, music, travel sound
 and arrival sound.
 
+The first time you pick a theme, you choose your detective. In the dog theme that's your
+breed: Labrador Retriever, Golden Retriever, Beagle, German Shepherd, Dalmatian, Poodle,
+Corgi or Husky. In the other themes you choose your hair and skin: short brown hair, long red
+hair, curly black hair, gray hair and a beard, black hair in a bun, or bald with a mustache.
+Each theme's hat, cap or goggles stays on top. The picture shows each choice as you move through the
+list, and "Your detective" on the main menu lets you change it any time.
+
 ## Playing
 
 Arrow keys move through menus, Enter chooses, Escape goes back, and F1 opens the full help.
@@ -97,6 +104,69 @@ Every gang has four henchmen, each with their own look and voice: in the dog the
 a scruffy alley cat, a kitten in a striped sweater, a black cat in a trench coat and a big
 orange cat who'd rather nap. They have a dozen different tricks between them, and a case
 never uses the same trick twice.
+
+Every case opens like an old news desk: the theme's sting, a teletype chattering, and a
+news flash read by the announcer. A real treasure has vanished from a real place in the
+first state of the trail, like the Liberty Bell from Independence National Historical Park
+in Philadelphia, a Tyrannosaurus rex skull from the Museum of the Rockies in Bozeman, or the
+world's largest ball of twine from Cawker City, Kansas. Each of the 50 states has its own
+treasure. Then your chief briefs you.
+
+Each trip shows your ride (a plane, a train or a time portal) flying across the map along a
+curved, dotted line, before the landing picture. The first time you land in a state during a
+case, the narrator reads a short travel note about it, like a page from a travel guide: Alaska
+is more than twice the size of Texas, Vermont makes more maple syrup than any other state. To
+skip them, turn off "Read about each state when you first land there" in Settings.
+
+The main menu plays the Coast to Caught theme tune, an upbeat original tune with its own sound
+in each theme. Short jingles play for a good clue, a warrant from the judge and a solved case.
+All the music is played on real orchestra instruments (the free Versilian Studios Chamber
+Orchestra samples), and the sound effects are real recordings too: a teletype, a judge's
+stamp, jail doors, handcuffs, sirens, jets, propeller planes and trains.
+
+Each state greets you with a short original tune in its own style of music: fiddle country
+in Tennessee, bluegrass in Kentucky, a Dixieland band in Louisiana, blues in Mississippi,
+ragtime piano in Missouri, cowboy music in Texas, a polka in Wisconsin, a sea shanty in
+Maine, a colonial march in Pennsylvania, big band swing in New York, a Motown groove in
+Michigan and more. Turn off "Play each state's own music when you land there" in Settings if
+you'd rather not hear it.
+
+Sign in with your name from the main menu, and your rank, detective record, trophies and
+saved case are your own. Everyone in the family can sign in and switch whenever they like,
+and your chief greets you by name (the chiefs know about 280 common first names; anyone
+else is greeted as detective).
+
+Witnesses describe five things about the thief, and the warrant needs them: their voice,
+hobby, favorite food, a habit, and their getaway ride, like a motor scooter, a horse-drawn
+carriage or a black sedan. Everything a witness tells you about the thief goes into your
+notebook and onto the warrant by itself. The moment the evidence fits only one suspect, the
+judge issues the warrant and the phone rings: it's your chief with the news. (Work it out
+first and fill in the warrant yourself, and the chief praises you for it at the arrest.)
+
+With the warrant in hand you don't need witnesses any more: you jump into your squad car
+(a police locomotive in the railway theme, a time cruiser in time travel) and the chase is
+on, siren wailing. As you race from state to state you hear about the states you drive
+through, and at every stop the thief leaves a tantalizing note with a clue to where they're
+heading next: a state's nickname, or something folks there will be saying. Follow the notes
+all the way and you catch the thief, as long as the clock hasn't run out. If it does, a sad little tune plays (with a sad
+dog whine in the cat and dog theme) and your detective hangs their head, until the chief
+perks you up with a firm pep talk for next time. Clues about where they're headed can be about a state's
+landmarks, capital, nickname and history, and also its flag, famous people from there and
+its sports teams. When you ask at a place you hear it first: the bell on the shop door, the
+clatter of the diner, the train station, the jazz club, the ticking clock shop.
+
+Now and then, after a good clue, you catch a glimpse of the thief: a tail whisking around a
+corner, a trench coat in the fog. Listen to which way their footsteps run, because that's the
+way they're heading. Other times they leave you a cheeky note with a riddle about their next
+state, read in the thief's own sneaky voice. Notes and sightings go in your notebook.
+
+Catch the thief and the treasure goes home to a cheering crowd, and the curator thanks you.
+"Your detective record" on the main menu keeps your trophy shelf of every treasure you've
+brought home, the thieves you've caught, your fastest case in each theme and how many of the
+50 states you've been to.
+
+Your chief sounds like a real commanding host: a lower, steadier voice with a touch of
+broadcast polish.
 
 Every state has its own soundscape, made from real field recordings: ocean surf on the
 coasts, a forest stream in the mountains, crickets on warm southern nights, and now and then
